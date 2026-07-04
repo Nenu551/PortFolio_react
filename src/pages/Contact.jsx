@@ -5,6 +5,7 @@ import {
     FaWhatsapp
 } from 'react-icons/fa';
 import emailjs from "@emailjs/browser";
+import toast from 'react-hot-toast';
 
 const Contact = () => {
     const [formData, setFormData] = useState({
@@ -27,6 +28,7 @@ const Contact = () => {
         e.preventDefault();
 
         setIsSubmitting(true);
+        const toastId = toast.loading('Sending message...');
 
         try {
             const result = await emailjs.send(
@@ -43,7 +45,7 @@ const Contact = () => {
 
             console.log(result);
 
-            alert("Message sent successfully!");
+            toast.success("Message sent successfully!", { id: toastId });
 
             setFormData({
                 name: "",
@@ -53,7 +55,7 @@ const Contact = () => {
             });
         } catch (error) {
             console.error(error);
-            alert("Failed to send message");
+            toast.error("Failed to send message", { id: toastId });
         } finally {
             setIsSubmitting(false);
         }

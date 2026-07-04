@@ -8,9 +8,12 @@ import Contact from "./pages/Contact"
 import Footer from "./components/Footer"
 import ScrollToTop from "./components/ScrollToTop"
 
+import { Toaster } from 'react-hot-toast'
+
 const App = () => {
   return (
     <div>
+      <Toaster position="top-right" toastOptions={{ style: { background: '#1e293b', color: '#fff' } }} />
       <ScrollToTop />
       <Navbar />
       <Routes>
