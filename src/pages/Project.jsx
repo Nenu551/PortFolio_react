@@ -32,6 +32,15 @@ const projectsData = [
         techStack: ["Html", "Css", "Tailwind", "Javascript"],
         githubLink: "https://github.com/Nenu551/chemicalWeb",
         liveLink: "https://chemicalweb2810.netlify.app/"
+    },
+    {
+        id: 6,
+        title: "Anime search Project",
+        description: "A full-stack Next.js and Apollo GraphQL application for seamlessly exploring anime with personalized user watchlists.",
+        image: "https://imgsrv.crunchyroll.com/cdn-cgi/image/fit=cover,format=auto,quality=85,width=1920/keyart/GRJ0X2V5Y-backdrop_wide",
+        techStack: ["Next.js", "React", "Firebase", "Graph-Ql"],
+        githubLink: "https://github.com/Nenu551/Aniverse",
+        liveLink: "https://aniverse-omega-beryl.vercel.app/"
     }
 ];
 
@@ -110,7 +119,7 @@ const Project = () => {
             <section className="relative z-10 max-w-6xl mx-auto my-16">
                 <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
                     <div className="p-8 text-center bg-white/5 backdrop-blur-md border border-white/10 rounded-3xl transition-transform duration-300 hover:-translate-y-1 hover:border-indigo-500/30 hover:shadow-[0_10px_30px_rgba(0,0,0,0.2)]">
-                        <AnimatedCounter end={3} suffix="+" duration={1500} />
+                        <AnimatedCounter end={4} suffix="+" duration={1500} />
                         <p className="text-lg text-slate-400 font-medium">Total Projects</p>
                     </div>
                     <div className="p-8 text-center bg-white/5 backdrop-blur-md border border-white/10 rounded-3xl transition-transform duration-300 hover:-translate-y-1 hover:border-indigo-500/30 hover:shadow-[0_10px_30px_rgba(0,0,0,0.2)]">
@@ -122,7 +131,7 @@ const Project = () => {
                         <p className="text-lg text-slate-400 font-medium">GitHub Repositories</p>
                     </div>
                     <div className="p-8 text-center bg-white/5 backdrop-blur-md border border-white/10 rounded-3xl transition-transform duration-300 hover:-translate-y-1 hover:border-indigo-500/30 hover:shadow-[0_10px_30px_rgba(0,0,0,0.2)]">
-                        <AnimatedCounter end={3} suffix="+" duration={2000} />
+                        <AnimatedCounter end={4} suffix="+" duration={2000} />
                         <p className="text-lg text-slate-400 font-medium">Completed Projects</p>
                     </div>
                 </div>
